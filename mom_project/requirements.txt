@@ -9,3 +9,10 @@ python-dotenv>=1.0.0
 requests>=2.31.0
 kaggle>=1.6.0
 uciutils>=0.0.5
+
+streamlit
+plotly
+pandas
+numpy
+matplotlib
+seaborn
